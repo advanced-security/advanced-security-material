@@ -3,7 +3,7 @@
 This page tracks the mapping between CodeQL bundle versions and the language-specific query and library pack versions included in each bundle.
 
 > **Auto-generated** — This file is maintained by an automated workflow. Do not edit manually.
-> Last updated: 2026-12-05
+> Last updated: 2026-12-19
 
 ## Version Matrix
 
@@ -11,6 +11,7 @@ This page tracks the mapping between CodeQL bundle versions and the language-spe
 
 | CodeQL Version | Release Date | cpp-queries | cpp-all | csharp-queries | csharp-all | go-queries | go-all | java-queries | java-all | rust-queries | rust-all | swift-queries | swift-all |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [2.27.7](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.7) | 2026-12-14 | 1.10.2 | 12.4.2 | 1.11.2 | 7.4.4 | 1.6.16 | 9.0.1 | 1.12.2 | 9.3.6 | 0.1.48 | 0.2.27 | 1.4.2 | 6.8.9 |
 | [2.27.6](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.6) | 2026-11-24 | 1.10.2 | 12.4.2 | 1.11.2 | 7.4.4 | 1.6.16 | 9.0.1 | 1.12.2 | 9.3.6 | 0.1.48 | 0.2.27 | 1.4.2 | 6.8.9 |
 | [2.27.5](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.5) | 2026-11-19 | 1.10.1 | 12.4.1 | 1.11.1 | 7.4.3 | 1.6.15 | 9.0.0 | 1.12.1 | 9.3.5 | 0.1.47 | 0.2.26 | 1.4.1 | 6.8.8 |
 | [2.27.4](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.4) | 2026-11-02 | 1.10.0 | 12.4.0 | 1.11.0 | 7.4.2 | 1.6.14 | 8.1.0 | 1.12.0 | 9.3.4 | 0.1.46 | 0.2.25 | 1.4.0 | 6.8.7 |
@@ -105,6 +106,7 @@ This page tracks the mapping between CodeQL bundle versions and the language-spe
 
 | CodeQL Version | Release Date | actions-queries | actions-all | javascript-queries | javascript-all | python-queries | python-all | ruby-queries | ruby-all |
 |---|---|---|---|---|---|---|---|---|---|
+| [2.27.7](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.7) | 2026-12-14 | 0.6.41 | 0.7.3 | 2.5.2 | 3.0.2 | 1.9.2 | 7.2.11 | 1.7.2 | 7.1.3 |
 | [2.27.6](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.6) | 2026-11-24 | 0.6.41 | 0.7.3 | 2.5.2 | 3.0.2 | 1.9.2 | 7.2.11 | 1.7.2 | 7.1.3 |
 | [2.27.5](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.5) | 2026-11-19 | 0.6.40 | 0.7.2 | 2.5.1 | 3.0.1 | 1.9.1 | 7.2.10 | 1.7.1 | 7.1.2 |
 | [2.27.4](https://github.com/github/codeql-action/releases/tag/codeql-bundle-v2.27.4) | 2026-11-02 | 0.6.39 | 0.7.1 | 2.5.0 | 3.0.0 | 1.9.0 | 7.2.9 | 1.7.0 | 7.1.1 |
